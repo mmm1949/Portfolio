@@ -38,7 +38,7 @@ export default function Home() {
             </h1>
 
             <p className="text-lg sm:text-xl md:text-2xl text-sky-300/90 font-medium max-w-2xl mx-auto">
-              Full-Stack Developer & Student at{" "}
+              SDE 1 at Amazon <br></br> B.Tech Grad from {" "}
               <span className="text-blue-400 font-semibold">NIT Durgapur</span>
             </p>
           </div>
